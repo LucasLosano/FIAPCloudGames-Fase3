@@ -1,0 +1,204 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\losan\\Desktop\\Pos\\Meus exemplos\\1A\\User-Microservice\\User-Microservice\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A105F381-E684-4300-B936-D63EBB2EFAF6}|..\\Application\\Application.csproj|c:\\users\\losan\\desktop\\pos\\meus exemplos\\1a\\user-microservice\\application\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6411BB81-9FB3-460D-A525-9B13C4E5AFC4}|User-Microservice.csproj|c:\\users\\losan\\desktop\\pos\\meus exemplos\\1a\\user-microservice\\user-microservice\\endpoints\\userendpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6411BB81-9FB3-460D-A525-9B13C4E5AFC4}|User-Microservice.csproj|solutionrelative:endpoints\\userendpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6411BB81-9FB3-460D-A525-9B13C4E5AFC4}|User-Microservice.csproj|c:\\users\\losan\\desktop\\pos\\meus exemplos\\1a\\user-microservice\\user-microservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6411BB81-9FB3-460D-A525-9B13C4E5AFC4}|User-Microservice.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A105F381-E684-4300-B936-D63EBB2EFAF6}|..\\Application\\Application.csproj|c:\\users\\losan\\desktop\\pos\\meus exemplos\\1a\\user-microservice\\application\\configurations\\httpconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A105F381-E684-4300-B936-D63EBB2EFAF6}|..\\Application\\Application.csproj|c:\\users\\losan\\desktop\\pos\\meus exemplos\\1a\\user-microservice\\application\\application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A105F381-E684-4300-B936-D63EBB2EFAF6}|..\\Application\\Application.csproj|c:\\users\\losan\\desktop\\pos\\meus exemplos\\1a\\user-microservice\\application\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6411BB81-9FB3-460D-A525-9B13C4E5AFC4}|User-Microservice.csproj|c:\\users\\losan\\desktop\\pos\\meus exemplos\\1a\\user-microservice\\user-microservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6411BB81-9FB3-460D-A525-9B13C4E5AFC4}|User-Microservice.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A105F381-E684-4300-B936-D63EBB2EFAF6}|..\\Application\\Application.csproj|c:\\users\\losan\\desktop\\pos\\meus exemplos\\1a\\user-microservice\\application\\exceptions\\baddataexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6411BB81-9FB3-460D-A525-9B13C4E5AFC4}|User-Microservice.csproj|c:\\users\\losan\\desktop\\pos\\meus exemplos\\1a\\user-microservice\\user-microservice\\appsettings.production.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6411BB81-9FB3-460D-A525-9B13C4E5AFC4}|User-Microservice.csproj|solutionrelative:appsettings.production.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6411BB81-9FB3-460D-A525-9B13C4E5AFC4}|User-Microservice.csproj|c:\\users\\losan\\desktop\\pos\\meus exemplos\\1a\\user-microservice\\user-microservice\\appsettings.homolog.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6411BB81-9FB3-460D-A525-9B13C4E5AFC4}|User-Microservice.csproj|solutionrelative:appsettings.homolog.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6411BB81-9FB3-460D-A525-9B13C4E5AFC4}|User-Microservice.csproj|c:\\users\\losan\\desktop\\pos\\meus exemplos\\1a\\user-microservice\\user-microservice\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6411BB81-9FB3-460D-A525-9B13C4E5AFC4}|User-Microservice.csproj|solutionrelative:appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserEndpoint.cs",
+              "DocumentMoniker": "C:\\Users\\losan\\Desktop\\Pos\\Meus exemplos\\1A\\User-Microservice\\User-Microservice\\Endpoints\\UserEndpoint.cs",
+              "RelativeDocumentMoniker": "Endpoints\\UserEndpoint.cs",
+              "ToolTip": "C:\\Users\\losan\\Desktop\\Pos\\Meus exemplos\\1A\\User-Microservice\\User-Microservice\\Endpoints\\UserEndpoint.cs",
+              "RelativeToolTip": "Endpoints\\UserEndpoint.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T15:59:16.844Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\losan\\Desktop\\Pos\\Meus exemplos\\1A\\User-Microservice\\User-Microservice\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\losan\\Desktop\\Pos\\Meus exemplos\\1A\\User-Microservice\\User-Microservice\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAIAwwD8AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T15:46:33.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BadDataException.cs",
+              "DocumentMoniker": "C:\\Users\\losan\\Desktop\\Pos\\Meus exemplos\\1A\\User-Microservice\\Application\\Exceptions\\BadDataException.cs",
+              "RelativeDocumentMoniker": "..\\Application\\Exceptions\\BadDataException.cs",
+              "ToolTip": "C:\\Users\\losan\\Desktop\\Pos\\Meus exemplos\\1A\\User-Microservice\\Application\\Exceptions\\BadDataException.cs",
+              "RelativeToolTip": "..\\Application\\Exceptions\\BadDataException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T15:45:50.495Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HTTPConfig.cs",
+              "DocumentMoniker": "C:\\Users\\losan\\Desktop\\Pos\\Meus exemplos\\1A\\User-Microservice\\Application\\Configurations\\HTTPConfig.cs",
+              "RelativeDocumentMoniker": "..\\Application\\Configurations\\HTTPConfig.cs",
+              "ToolTip": "C:\\Users\\losan\\Desktop\\Pos\\Meus exemplos\\1A\\User-Microservice\\Application\\Configurations\\HTTPConfig.cs",
+              "RelativeToolTip": "..\\Application\\Configurations\\HTTPConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T15:45:38.564Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Application",
+              "DocumentMoniker": "C:\\Users\\losan\\Desktop\\Pos\\Meus exemplos\\1A\\User-Microservice\\Application\\Application.csproj",
+              "RelativeDocumentMoniker": "..\\Application\\Application.csproj",
+              "ToolTip": "C:\\Users\\losan\\Desktop\\Pos\\Meus exemplos\\1A\\User-Microservice\\Application\\Application.csproj",
+              "RelativeToolTip": "..\\Application\\Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-05T15:45:02.927Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "C:\\Users\\losan\\Desktop\\Pos\\Meus exemplos\\1A\\User-Microservice\\Application\\Services\\EmailService.cs",
+              "RelativeDocumentMoniker": "..\\Application\\Services\\EmailService.cs",
+              "ToolTip": "C:\\Users\\losan\\Desktop\\Pos\\Meus exemplos\\1A\\User-Microservice\\Application\\Services\\EmailService.cs",
+              "RelativeToolTip": "..\\Application\\Services\\EmailService.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAIAxwCoAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T14:50:59.095Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\losan\\Desktop\\Pos\\Meus exemplos\\1A\\User-Microservice\\Application\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "..\\Application\\Services\\UserService.cs",
+              "ToolTip": "C:\\Users\\losan\\Desktop\\Pos\\Meus exemplos\\1A\\User-Microservice\\Application\\Services\\UserService.cs",
+              "RelativeToolTip": "..\\Application\\Services\\UserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAACHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T14:47:14.683Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\losan\\Desktop\\Pos\\Meus exemplos\\1A\\User-Microservice\\User-Microservice\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\losan\\Desktop\\Pos\\Meus exemplos\\1A\\User-Microservice\\User-Microservice\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-05T02:55:29.119Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.Production.json",
+              "DocumentMoniker": "C:\\Users\\losan\\Desktop\\Pos\\Meus exemplos\\1A\\User-Microservice\\User-Microservice\\appsettings.Production.json",
+              "RelativeDocumentMoniker": "appsettings.Production.json",
+              "ToolTip": "C:\\Users\\losan\\Desktop\\Pos\\Meus exemplos\\1A\\User-Microservice\\User-Microservice\\appsettings.Production.json",
+              "RelativeToolTip": "appsettings.Production.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-05T02:42:51.217Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.Homolog.json",
+              "DocumentMoniker": "C:\\Users\\losan\\Desktop\\Pos\\Meus exemplos\\1A\\User-Microservice\\User-Microservice\\appsettings.Homolog.json",
+              "RelativeDocumentMoniker": "appsettings.Homolog.json",
+              "ToolTip": "C:\\Users\\losan\\Desktop\\Pos\\Meus exemplos\\1A\\User-Microservice\\User-Microservice\\appsettings.Homolog.json",
+              "RelativeToolTip": "appsettings.Homolog.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-05T02:42:49.838Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\losan\\Desktop\\Pos\\Meus exemplos\\1A\\User-Microservice\\User-Microservice\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "appsettings.Development.json",
+              "ToolTip": "C:\\Users\\losan\\Desktop\\Pos\\Meus exemplos\\1A\\User-Microservice\\User-Microservice\\appsettings.Development.json",
+              "RelativeToolTip": "appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-05T02:42:48.289Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

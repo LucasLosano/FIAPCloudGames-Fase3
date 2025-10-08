@@ -1,0 +1,99 @@
+trigger:
+  branches:
+    include:
+      - main
+
+variables:
+- group: ProductionEnviromentVariables
+- group: LowerEnviromentVariables
+- group: GlobalVariables
+
+stages:
+  - stage: 'Build'
+    displayName: 'Build'
+    jobs:
+    - job: 'Build'
+      displayName: 'Build App'
+
+      steps:
+      - task: UseDotNet@2
+        displayName: 'Use .NET SDK 8.x'
+        inputs:
+          packageType: 'sdk'
+          version: '8.x'
+
+      - task: DotNetCoreCLI@2
+        displayName: 'Restore project'
+        inputs:
+          command: 'restore'
+          projects: '**/*.csproj'
+
+      - task: DotNetCoreCLI@2
+        displayName: 'Build project'
+        inputs:
+          command: 'build'
+          arguments: '--no-restore --configuration $(buildConfiguration)'
+          projects: '**/*.csproj'
+
+      - task: DotNetCoreCLI@2
+        displayName: 'Run tests'
+        inputs:
+          command: 'test'
+          arguments: '--no-build --configuration $(buildConfiguration)'
+          projects: '**/*Test.csproj'
+
+      - task: DotNetCoreCLI@2
+        displayName: 'Publish project'
+        inputs:
+          command: 'publish'
+          publishWebProjects: false
+          arguments: '--no-build --configuration $(buildConfiguration) --output $(Build.ArtifactStagingDirectory)/$(buildConfiguration)'
+          projects: '**/*.csproj'
+
+      - publish: '$(Build.ArtifactStagingDirectory)'
+        artifact: drop 
+
+
+  - stage: 'DeployHomolog'
+    displayName: 'Deploy to Homolog'
+    dependsOn: Build
+    jobs:
+    - deployment: 'DeployToHomolog'
+      displayName: 'Deploy to Docker'
+      environment: 'Homolog'
+
+      strategy:
+        runOnce:
+          deploy:
+            steps:
+            - checkout: self
+            - task: Docker@2
+              displayName: 'Build image and push to $(containerRegistry)Lower - $(Build.SourcesDirectory)'
+              inputs:
+                containerRegistry: 'DockerRegistryLowerEnvironment'
+                repository: 'lucaslosano/userservice-homolog'
+                command: 'buildAndPush'
+                Dockerfile: '$(Build.SourcesDirectory)/Dockerfile'
+                tags: |
+                  $(Build.BuildId)
+
+            - task: AzureContainerApps@1
+              displayName: 'Running image in $(containerRegistry)Lower'
+              inputs:
+                azureSubscription: 'Azure for Students(9ac5a53d-f7fb-4ba5-a6cc-ec928d3554bf)'
+                imageToDeploy: 'docker.io/lucaslosano/userservice-homolog:$(Build.BuildId)'
+                containerAppName: 'userservicelower'
+                resourceGroup: '$(resourceGroupName)Lower'
+                targetPort: '5230'
+                environmentVariables: |
+                  ASPNETCORE_ENVIRONMENT=Homolog
+                  DD_API_KEY=$(DD_API_KEY)
+                  DD_SITE=us3.datadoghq.com
+                  DD_ENV=homolog
+                  DD_SERVICE=$(containerAppName)homolog
+                  DD_VERSION=$(Build.BuildId)
+                  DD_LOGS_INJECTION=true
+                  DD_LOGS_ENABLED=true
+                  DD_APPSEC_ENABLED=true
+                  DD_IAST_ENABLED=true
+                  DD_APPSEC_SCA_ENABLED=true
